@@ -1,12 +1,12 @@
 from API import get_all_artist_song_urls
 from parser_song import parser_song
 import time
-import requests
 
-
+# C:/Users/Egor2005/PycharmProjects/pareser_ginius/src/data/output/* - Путь к песням
+# Slava KPSS 993773
 
 def main():
-    artist_id = 993773  # Slava KPSS
+    artist_id = 626435
 
     song_urls = get_all_artist_song_urls(artist_id)
 
@@ -15,6 +15,8 @@ def main():
         lyrics = parser_song(url)
         print(f"✅ {len(lyrics)} символов извлечено\n")
         time.sleep(2)
+
+
 
 
 if __name__ == "__main__":
